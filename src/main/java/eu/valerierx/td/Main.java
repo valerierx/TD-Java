@@ -5,7 +5,7 @@ import eu.valerierx.td.game.people.Player;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    static void main() {
+    public static void main(String[] args) {
         Player alice = new Player("Alice");
         Player bob = new Player("Bob");
 
@@ -22,6 +22,8 @@ public class Main {
         System.out.println(alice);
         System.out.println(bob);
 
+        bob.addScore(-200);
+        System.out.println(bob);
         System.out.println(alice.equals("alice"));
         System.out.println(alice.equals(new Player("BOB")));
         System.out.println(bob == new Player("BOB"));

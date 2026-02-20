@@ -1,9 +1,16 @@
 plugins {
     id("java")
+    application
 }
 
 group = "eu.valerierx.td"
 version = "1.0-SNAPSHOT"
+
+
+application {
+    mainClass = "eu.valerierx.td.Main"
+}
+
 
 repositories {
     mavenCentral()
@@ -18,3 +25,4 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+
