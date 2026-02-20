@@ -24,7 +24,7 @@ public class Player {
     public Player() {
         nombreDeJoueurs++;
         this.score = 0;
-        this.name = "Player" + nombreDeJoueurs;
+        this.name = "Joueur" + nombreDeJoueurs;
     }
 
     /**
